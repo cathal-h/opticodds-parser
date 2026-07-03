@@ -1,0 +1,49 @@
+{
+  "data": [
+    {
+      "fixture_id": "fixture-abc123",
+      "sportsbook": "pinnacle",
+      "odds": [
+        {
+          "market": "Moneyline",
+          "name": "Team A",
+          "selection": "Team A",
+          "price": 1.85,
+          "price_american": -118,
+          "is_main": true,
+          "grouping_key": "ml-abc123",
+          "player_id": "",
+          "entry_id": "1001"
+        },
+        {
+          "market": "Moneyline",
+          "name": "Team B",
+          "selection": "Team B",
+          "price": 2.10,
+          "price_american": 110,
+          "is_main": true,
+          "grouping_key": "ml-abc123",
+          "player_id": "",
+          "entry_id": "1002"
+        }
+      ]
+    },
+    {
+      "fixture_id": "fixture-abc123",
+      "sportsbook": "bet365",
+      "odds": [
+        {
+          "market": "Moneyline",
+          "name": "Team A",
+          "selection": "Team A",
+          "price": 1.83,
+          "price_american": -120,
+          "is_main": true,
+          "grouping_key": "ml-abc123-b365",
+          "player_id": "",
+          "entry_id": "1003"
+        }
+      ]
+    }
+  ]
+}

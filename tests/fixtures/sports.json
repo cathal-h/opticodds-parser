@@ -1,0 +1,7 @@
+{
+  "data": [
+    {"id": "football", "name": "Football"},
+    {"id": "esports", "name": "Esports"},
+    {"id": "basketball", "name": "Basketball"}
+  ]
+}
